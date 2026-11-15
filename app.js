@@ -424,7 +424,7 @@
         return "<tr><td>" + esc(x[0]) + "</td><td>" + (x[4] ? esc(x[1]) + " <small>(" + esc(x[2]) + ")</small>" : "&mdash;") + "</td><td>" + x[3] + " %</td><td>" + (x[4] ? "&#9989;" : "&#10060;") + "</td></tr>";
       }).join("");
       const n = o.r.filter(function (x) { return x[4]; }).length;
-      h += '<details class="ocr-eq" open><summary>Nombres leídos en la captura: ' + n + " de " + o.r.length + " emparejados con el Excel</summary>" +
+      h += '<details class="ocr-eq"><summary>Nombres leídos en la captura: ' + n + " de " + o.r.length + " emparejados con el Excel</summary>" +
         '<div class="tw"><table class="ocr-t"><thead><tr><th>Leído</th><th>Jugador del Excel</th><th>Parecido</th><th>OK</th></tr></thead><tbody>' + filas + "</tbody></table></div>" +
         '<p class="nota">Puede haber jugadores de la plantilla que no jugaron el partido, por eso no se listan los que no aparecen.</p></details>';
     }
