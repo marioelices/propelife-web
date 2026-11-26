@@ -742,7 +742,7 @@
   }
   function vistaCopa() {
     const C = DATA.copa;
-    let h = "<h1>Copa Panagiotis</h1>" + '<p class="sub">Vista previa · solo visible con tu enlace privado</p>';
+    let h = "<h1>Copa Panagiotis</h1>" + '<p class="sub">Cuadro de la Copa</p>';
     if (!C || !C.rondas || !C.rondas.length) return h + '<p class="empty">Aún no hay cruces en el cuadro.</p>';
     C.rondas.forEach(function (ron) {
       h += '<details class="rsec" open><summary><span>🏅</span><span>' + esc(ron.nombre) + '</span></summary><div class="rbody">';
